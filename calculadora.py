@@ -42,7 +42,7 @@ def main():
             print(error)
             continue
 
-        print(f"Resultado: {resultado:g}")
+        print(f"Resultado: {resultado:.15g}")
 
 
 if __name__ == "__main__":

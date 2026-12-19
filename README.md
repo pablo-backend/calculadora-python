@@ -23,6 +23,12 @@ python calculadora.py
 
 En algunos equipos con Windows puede ser necesario usar `py calculadora.py`.
 
+## Cómo ejecutar las pruebas
+
+```bash
+python -m unittest
+```
+
 ## Autor
 
 Pablo Contreras
